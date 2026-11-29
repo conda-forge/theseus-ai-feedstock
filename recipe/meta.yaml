@@ -13,7 +13,7 @@ source:
     - atomic-add.patch
 
 build:
-  number: 9
+  number: 10
   skip: true  # [win]
   missing_dso_whitelist:
     # pytorch builds put the libs in the wrong place, but hard to unbundle, see
